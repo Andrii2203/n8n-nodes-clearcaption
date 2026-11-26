@@ -7,7 +7,7 @@ export class ClearCaption implements INodeType {
 	description: INodeTypeDescription = {
 		displayName: 'ClearCaption',
 		name: 'clearCaption',
-		icon: 'file:clearcaption.png',
+		icon: { light: 'file:../../icons/clearcaption.svg', dark: 'file:../../icons/clearcaption.dark.svg' },
 		group: ['transform'],
 		version: 1,
 		subtitle: 'YouTube transcripts',
@@ -32,7 +32,7 @@ export class ClearCaption implements INodeType {
 					{
 						name: 'Get Transcripts',
 						value: 'get',
-						action: 'Get YouTube transcripts',
+						action: 'Get transcripts',
 						routing: { request: { method: 'POST', url: ACTOR_URL, timeout: 300000 } },
 					},
 				],

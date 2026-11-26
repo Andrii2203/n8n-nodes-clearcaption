@@ -1,10 +1,12 @@
-import type { IAuthenticateGeneric, ICredentialTestRequest, ICredentialType, INodeProperties } from 'n8n-workflow';
+import type { IAuthenticateGeneric, ICredentialTestRequest, ICredentialType, Icon, INodeProperties } from 'n8n-workflow';
 
 // Apify API token for the ClearCaption node. Free account: https://console.apify.com/sign-up
 export class ClearCaptionApi implements ICredentialType {
 	name = 'clearCaptionApi';
 
 	displayName = 'ClearCaption (Apify API Token) API';
+
+	icon: Icon = { light: 'file:../icons/clearcaption.svg', dark: 'file:../icons/clearcaption.dark.svg' };
 
 	documentationUrl = 'https://docs.apify.com/platform/integrations/api#api-token';
 

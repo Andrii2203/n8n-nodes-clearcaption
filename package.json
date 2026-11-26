@@ -1,6 +1,6 @@
 {
   "name": "n8n-nodes-clearcaption",
-  "version": "0.1.4",
+  "version": "0.1.5",
   "description": "n8n node: YouTube transcripts and subtitles (text, SRT, VTT) for videos, channels and playlists, with optional timestamped translation. Works from any server.",
   "keywords": [
     "n8n-community-node-package",
@@ -45,7 +45,7 @@
     "n8n-workflow": "*"
   },
   "scripts": {
-    "build": "tsc && node -e \"require('fs').cpSync('nodes/ClearCaption/clearcaption.png','dist/nodes/ClearCaption/clearcaption.png')\"",
+    "build": "tsc && node -e \"require('fs').cpSync('icons','dist/icons',{recursive:true})\"",
     "prepublishOnly": "npm run build"
   },
   "devDependencies": {
