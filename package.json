@@ -1,16 +1,47 @@
 {
   "name": "n8n-nodes-clearcaption",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "description": "n8n node: YouTube transcripts and subtitles (text, SRT, VTT) for videos, channels and playlists, with optional timestamped translation. Works from any server.",
-  "keywords": ["n8n-community-node-package", "n8n", "youtube", "transcript", "subtitles", "captions", "srt", "vtt", "translation", "apify"],
+  "keywords": [
+    "n8n-community-node-package",
+    "n8n",
+    "youtube",
+    "transcript",
+    "subtitles",
+    "captions",
+    "srt",
+    "vtt",
+    "translation",
+    "apify"
+  ],
   "license": "MIT",
   "homepage": "https://apify.com/clearcaption/youtube-transcript-translate",
-  "repository": { "type": "git", "url": "git+https://github.com/Andrii2203/n8n-nodes-clearcaption.git" },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Andrii2203/n8n-nodes-clearcaption.git"
+  },
   "main": "index.js",
-  "files": ["dist", "index.js", "README.md", "LICENSE"],
+  "files": [
+    "dist",
+    "index.js",
+    "README.md",
+    "LICENSE"
+  ],
   "n8n": {
     "n8nNodesApiVersion": 1,
-    "credentials": ["dist/credentials/ClearCaptionApi.credentials.js"],
-    "nodes": ["dist/nodes/ClearCaption/ClearCaption.node.js"]
+    "credentials": [
+      "dist/credentials/ClearCaptionApi.credentials.js"
+    ],
+    "nodes": [
+      "dist/nodes/ClearCaption/ClearCaption.node.js"
+    ]
+  },
+  "author": {
+    "name": "ClearCaption",
+    "email": "Andrii2203@users.noreply.github.com",
+    "url": "https://github.com/Andrii2203"
+  },
+  "peerDependencies": {
+    "n8n-workflow": "*"
   }
 }
